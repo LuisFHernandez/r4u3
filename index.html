@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora básica</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="calculadora" id="calculadora-principal">
+        <h2>Calculadora básica</h2>
+        <div class="pantalla" id="pantalla">0</div>
+        <div class="botones">
+            <button class="btn clear" onclick="limpiar()">C</button>
+            <button class="btn op" onclick="setOperacion('/')">/</button>
+            <button class="btn num" onclick="agregarNumero('7')">7</button>
+            <button class="btn num" onclick="agregarNumero('8')">8</button>
+            <button class="btn num" onclick="agregarNumero('9')">9</button>
+            <button class="btn op" onclick="setOperacion('*')">*</button>
+            <button class="btn num" onclick="agregarNumero('4')">4</button>
+            <button class="btn num" onclick="agregarNumero('5')">5</button>
+            <button class="btn num" onclick="agregarNumero('6')">6</button>
+            <button class="btn op" onclick="setOperacion('-')">-</button>
+            <button class="btn num" onclick="agregarNumero('1')">1</button>
+            <button class="btn num" onclick="agregarNumero('2')">2</button>
+            <button class="btn num" onclick="agregarNumero('3')">3</button>
+            <button class="btn op" onclick="setOperacion('+')">+</button>
+            <button class="btn num zero" onclick="agregarNumero('0')">0</button>
+            <button class="btn num" onclick="agregarNumero('.')">.</button>
+            <button class="btn result" onclick="calcular()">=</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
